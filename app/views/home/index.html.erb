@@ -1,0 +1,27 @@
+<div class="flex flex-col justify-end items-center bg-white w-full h-full min-h-screen py-[50px] px-5">
+    <%= image_tag(asset_path("duck_logo.svg"), class: "w-[240px] h-[55px] aspect-[240/55] object-fit") %>
+    <div class="h-[121px] w-full bg-transparent"></div>
+    <div class="bg-gray-50 w-full flex flex-row items-center py-4 pl-4 pr-10 rounded-lg gap-1">
+        <div class="w-[88px] h-[88px] aspect-square object-fit flex justify-center items-center">
+            <%= image_tag(asset_path("puzzle_piece.svg"), class: "w-full") %>
+        </div>
+        <div class="flex flex-col gap-2 items-start justify-center">
+            <div class="<%= body_5_class %> text-gray-700">하나의 팀에서 선택하기</div>
+            <div class="<%= body_1_class %> text-gray-400">한 그룹에서만 선택해서<br>취향표를 만들어요</div>
+        </div>
+    </div>
+    <div class="h-[21px] w-full bg-transparent"></div>
+    <div class="bg-gray-50 w-full flex flex-row items-center py-4 pl-4 pr-10 rounded-lg gap-1">
+        <div class="w-[88px] h-[88px] aspect-square object-fit flex justify-center items-center">
+            <%= image_tag(asset_path("puzzle.svg"), class: "w-[50px] object-fit") %>
+        </div>
+        <div class="flex flex-col gap-2 items-start justify-center">
+            <div class="<%= body_5_class %> text-gray-700">여러 팀에서 선택하기</div>
+            <div class="<%= body_1_class %> text-gray-400">여러 그룹을 자유롭게 선택해서<br>취향표를 만들어요</div>
+        </div>
+    </div>
+    <div class="w-full h-[45px] bg-transparent"></div>
+    <div class="<%= caption_2_class %> text-gray-600">추가요청이 있다면 알려주세요!</div>
+    <div class="w-full h-4 bg-transparent"></div>
+    <div class="<%= caption_1_class %> text-gray-600">@DevvTyga</div>
+</div>

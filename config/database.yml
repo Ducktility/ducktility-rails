@@ -1,0 +1,47 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  timeout: 5000
+
+development:
+  <<: *default
+  database: <%= ENV['DB_NAME'] %>
+  host: <%= ENV['DB_HOST'] %>
+  username: <%= ENV['DB_USERNAME'] %>
+  password: <%= ENV['DB_PASSWORD'] %>
+  port: <%= ENV['DB_PORT'] %>
+  url: <%= ENV['DB_URL'] %>
+  # database: kot_development
+
+test:
+  <<: *default
+  database: <%= ENV['DB_NAME'] %>
+  host: <%= ENV['DB_HOST'] %>
+  username: <%= ENV['DB_USERNAME'] %>
+  password: <%= ENV['DB_PASSWORD'] %>
+  port: <%= ENV['DB_PORT'] %>
+  url: <%= ENV['DB_URL'] %>
+  # database: kot_test
+
+production:
+  primary:
+    <<: *default
+    database: <%= ENV['DB_NAME'] %>
+    host: <%= ENV['DB_HOST'] %>
+    username: <%= ENV['DB_USERNAME'] %>
+    password: <%= ENV['DB_PASSWORD'] %>
+    port: <%= ENV['DB_PORT'] %>
+    url: <%= ENV['DB_URL'] %>
+  cache:
+    <<: *default
+    database: kot_production_cache
+    migrations_paths: db/cache_migrate
+  queue:
+    <<: *default
+    database: kot_production_queue
+    migrations_paths: db/queue_migrate
+  cable:
+    <<: *default
+    database: kot_production_cable
+    migrations_paths: db/cable_migrate

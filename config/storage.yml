@@ -1,0 +1,16 @@
+test:
+  service: Disk
+  root: <%= Rails.root.join("tmp/storage") %>
+
+local:
+  service: Disk
+  root: <%= Rails.root.join("storage") %>
+
+supabase:
+  service: S3
+  endpoint: <%= ENV['SUPABASE_STORAGE_ENDPOINT'] %>
+  region: ap-northeast-2
+  bucket: kot
+  access_key_id: <%= ENV['SUPABASE_KEY'] %>
+  secret_access_key: <%= ENV['SUPABASE_KEY_SECRET'] %>
+  force_path_style: true
