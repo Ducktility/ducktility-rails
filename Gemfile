@@ -21,7 +21,7 @@ gem 'tailwindcss-ruby', '~> 3.4.17'
 gem "jb"
 gem "jbuilder"
 gem "devise"
-gem 'dotenv-rails', '~> 2.1', '>= 2.1.1'
+gem 'dotenv-rails', '~> 3.1'
 gem "aws-sdk-s3"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
