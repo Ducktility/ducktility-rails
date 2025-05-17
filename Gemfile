@@ -58,7 +58,7 @@ group :development, :test do
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
 end
-gem "hotwire-livereload", "~> 1.4", group: :development
+gem "hotwire-livereload", "~> 2.0", group: :development
 
 group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
